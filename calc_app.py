@@ -15,5 +15,10 @@ def add(a, b):
     return jsonify({"result": a + b})
 
 
+@app.route("/subtract/<int:a>/<int:b>")
+def subtract(a, b):
+    return jsonify({"result": a - b})
+
+
 if __name__ == "__main__":
     app.run(debug=True)
