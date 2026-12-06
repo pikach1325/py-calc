@@ -6,7 +6,17 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return jsonify({
-        "message": "Flask Calculator API"
+        "message": "Flask Calculator API",
+        "endpoints": {
+            "add": {
+                "path": "/add/<int:a>/<int:b>",
+                "example": "/add/5/3",
+            },
+            "subtract": {
+                "path": "/subtract/<int:a>/<int:b>",
+                "example": "/subtract/10/4",
+            },
+        },
     })
 
 
